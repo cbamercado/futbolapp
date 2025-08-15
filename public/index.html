@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fútbol Convocatoria</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Convocatoria de Fútbol</h1>
+    <div id="status-message" class="status-message"></div>
+    <div id="convocatoria-info">
+      <p id="convocatoria-date"></p>
+      <p id="lugares-restantes"></p>
+    </div>
+    
+    <div class="actions">
+      <input type="text" id="playerName" placeholder="Tu nombre" autocomplete="off">
+      <button id="joinBtn">Quiero Jugar</button>
+      <button id="leaveBtn" style="display: none;">Darse de Baja</button>
+    </div>
+
+    <div class="lists-container">
+      <div class="list">
+        <h2>Titulares (<span id="titulares-count">0</span>)</h2>
+        <ul id="titulares-list"></ul>
+      </div>
+      <div class="list">
+        <h2>Suplentes (<span id="suplentes-count">0</span>)</h2>
+        <ul id="suplentes-list"></ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
